@@ -1,6 +1,7 @@
 # 🎸 Air Guitar
 
-An Iron Man style air guitar you play with your hands and a webcam. Built with 🐍 Python, ✋ MediaPipe, 👁️ OpenCV and 🔊 pygame.
+An Iron Man style air guitar you play with your hands and a webcam.
+Built with 🐍 Python, ✋ MediaPipe, 👁️ OpenCV and 🔊 pygame.
 
 - 🤚 **Left hand:** pinch and drag to draw a guitar string, then sweep a fingertip across it to pluck.
 - 🥁 **Right hand:** tap downward in the air for drums (high = 🎩 hi-hat, middle = 🪘 snare, low = 🦶 kick).
